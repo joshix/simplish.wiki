@@ -15,7 +15,7 @@ Existing localizations are included with stable releases of the Simplish theme. 
 ### Creating a new translation
 
 1. Read the general Wordpress instructions at: http://codex.wordpress.org/Translating_WordPress
-2. The file you need to translate is the file simplish/languages/simplish.pot. It is included in the Simplish distribution, but the latest version at http://simplish.googlecode.com/hg/languages/simplish.pot should be used to ensure localizations are current.
+2. The file you need to translate is the file `simplish/languages/simplish.pot`. It is included in the Simplish distribution, but the latest version at https://github.com/joshix/simplish/blob/master/languages/simplish.pot should be used to ensure localizations are current.
 3. Use the `.pot` template to create your own plain-text localization file (`*.po`) and its binary encoding (`*.mo`), both named with the correct country code (e.g. `fr_FR.mo` for the **french_FRANCE** language/geo pair). **Poedit** is a tool for this translation process; see http://www.poedit.net.
 
 Once you have finalized your translation, create a new issue (on the Issues tab) and attach your .po and .mo files. (NB: .mo files are easily generated & this part of the process should probably change to only request the text .po.)
@@ -24,12 +24,12 @@ State the release version or hg revision of Simplish on which you based your loc
 
 ### Improving an existing translation
 
-To improve, correct, update, or create a country/region variant of an existing localization, download the nearest-match .po file from the simplish/languages/ directory, if any, and edit as described above, attaching the resulting xy_ZZ.po file to a new Issue to let the project know about it.
+To improve, correct, update, or create a country/region variant of an existing localization, download the nearest-match `.po` file from the `simplish/languages/` directory, if any, and edit as described above, attaching the resulting `xy_ZZ.po` file to a new Issue to let the project know about it.
 
 ### Synchronizing a translation with the latest version of Simplish
 
 Translations can be (mostly) mechanically updated with the latest Simplish strings template. To do so, obtain the translation you want to update, along with the `simplish.pot` file from the tip of the source repository.
-1. Open the old .po file in Poedit (eg. `fr_FR.po`).
+1. Open the old `.po` file in Poedit (eg. `fr_FR.po`).
 2. Select **Catalog > Update from POT file ...**
 3. Select the `simplish.pot` file in the resulting dialog.
 4. Poedit adds new items to translate, and pares those strings no longer in use.
