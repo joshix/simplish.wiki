@@ -29,8 +29,9 @@ To improve, correct, update, or create a country/region variant of an existing l
 ### Synchronizing a translation with the latest version of Simplish
 
 Translations can be (mostly) mechanically updated with the latest Simplish strings template. To do so, obtain the translation you want to update, along with the `simplish.pot` file from the tip of the source repository.
-1. Open the old .po file in Poedit (eg. `fr_FR.po`). 1. Select **Catalog > Update from POT file ...**
-2. Select the `simplish.pot` file in the resulting dialog.
-3. Poedit adds new items to translate, and pares those strings no longer in use.
-4. Translate any new or significantly modified strings as for a new translation.
-5. Attach the resulting `.po` file to an issue as for a new translation, above.
+1. Open the old .po file in Poedit (eg. `fr_FR.po`).
+2. Select **Catalog > Update from POT file ...**
+3. Select the `simplish.pot` file in the resulting dialog.
+4. Poedit adds new items to translate, and pares those strings no longer in use.
+5. Translate any new or significantly modified strings as for a new translation.
+6. Attach the resulting `.po` file to an issue as for a new translation, above.
