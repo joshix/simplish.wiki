@@ -28,5 +28,5 @@ Version 2.6 added admin panel custom image header controls under **Appearance** 
 Three-column layouts and the like. Placing widgets.
 
 ## See Also
-* CssGuide
-* Localization
+* [CssGuide](Guide-to-Simplish-CSS)
+* [Localization](Localization)
